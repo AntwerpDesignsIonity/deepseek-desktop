@@ -12,8 +12,8 @@
   "license": "ISC",
   "description": "A desktop version of DeepSeek, an AI-powered application that provides intelligent assistance and interaction. This application allows users to access DeepSeek's chat interface directly from their desktop, with support for local storage and cookies.",
   "devDependencies": {
-    "electron": "^34.0.1",
-    "electron-builder": "^24.6.3"
+    "electron": "^39.8.5",
+    "electron-builder": "^26.8.1"
   },
   "repository": {
     "type": "git",
